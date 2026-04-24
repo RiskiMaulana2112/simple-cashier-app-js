@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Kasir</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h2>Menu Produk</h2>
+    <div id="list" class="list"></div>
+
+    <a href="tambah.html" class="btn tambah">+ Tambah Produk</a>
+
+    <h2>Keranjang</h2>
+    <div id="cart" class="cart"></div>
+
+    <div class="summary">
+        <h3>Total: <span id="total">Rp 0</span></h3>
+
+        <button onclick="clearCart()" class="btn clear">Hapus Semua</button>
+
+        <input type="number" id="bayar" placeholder="Uang bayar" class="input-bayar">
+
+        <h3>Kembalian: <span id="kembalian">Rp 0</span></h3>
+
+        <button onclick="prosesBayar()" class="btn bayar">Proses Bayar</button>
+
+    </div>
+
+    <div id="notif" class="notif"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,197 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #1e1e2f;
+    color: white;
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+}
+
+.container {
+    width: 350px;
+    background: #2c2c3e;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+h2 {
+    margin-top: 20px;
+}
+
+/* KERANJANG */
+.cart {
+    margin-top: 10px;
+}
+
+.cart-item {
+    background: #3a3a55;
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cart-item button {
+    background: crimson;
+    border: none;
+    color: white;
+    padding: 5px 8px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* TOTAL & BUTTON */
+.summary {
+    margin-top: 15px;
+}
+
+.btn {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn.clear {
+    background: crimson;
+}
+
+.btn.bayar {
+    background: orange;
+}
+
+/* NOTIF */
+.notif {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: #4caf50;
+    padding: 10px 15px;
+    border-radius: 6px;
+    display: none;
+}
+
+#list button:active {
+    transform: scale(0.95);
+}
+
+#cart {
+    margin-top: 10px;
+    text-align: left;
+}
+
+.cart-item {
+    background: #3a3a5a;
+    padding: 8px;
+    margin: 5px 0;
+    border-radius: 5px;
+}
+
+.cart-item button {
+    float: right;
+    background: red;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+.btn-clear {
+    background: orangered;
+    border-top: 10px;
+}
+
+.btn-bayar {
+    background: orange;
+    margin-top: 10px;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+.btn.tambah {
+    display: block ;
+    text-align: center;
+    background: #4caf50;
+    margin-top: 8px;
+    text-decoration: none;
+    color: white;
+}
+
+/*hapus menu */
+.product-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #3a3a55;
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 6px;
+}
+
+.product-item span {
+    cursor: pointer;
+}
+
+.product-item button {
+    background: crimson;
+    border: none;
+    color: white;
+    padding: 2,5px 5px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.input-bayar{
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 6px;
+    border: none;
+}
+.product-item {
+    margin-bottom: 12px;
+}
+
+/* KOTAK PRODUK */
+.produk-card {
+    background: #3a3a55;
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.produk-card:hover {
+    background: #50507a;
+}
+
+.produk-card p {
+    margin: 0;
+    font-weight: bold;
+}
+
+.produk-card small {
+    color: #ccc;
+}
+
+/* TOMBOL HAPUS DI BAWAH */
+.btn-hapus {
+    width: 100%;
+    margin-top: 5px;
+    padding: 8px;
+    background: crimson;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+}
+
+.btn-hapus:hover {
+    opacity: 0.8;
+}
